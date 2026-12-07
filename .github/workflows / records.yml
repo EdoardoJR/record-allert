@@ -1,4 +1,4 @@
-name: Controllo record
+name: Record check
 on:
   schedule:
     - cron: '0 9 * * *'
@@ -21,4 +21,4 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Aggiornamento snapshot record"
+          commit_message: "Update records snapshot"
